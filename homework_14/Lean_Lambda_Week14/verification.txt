@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+$ lake build
+ℹ [2/4] Built LambdaCalculus (319ms)
+info: LambdaCalculus.lean:37:0: 7
+info: LambdaCalculus.lean:38:0: fun x => 7
+info: LambdaCalculus.lean:130:0: Church 1 + 2 = 3
+info: LambdaCalculus.lean:131:0: Church 2 * 2 = 4
+info: LambdaCalculus.lean:132:0: "Lean!!!"
+info: LambdaCalculus.lean:163:0: ALL GUARDS PASSED
+Build completed successfully (4 jobs).
+
+$ lean LambdaCalculus.lean
+7
+fun x => 7
+Church 1 + 2 = 3
+Church 2 * 2 = 4
+"Lean!!!"
+ALL GUARDS PASSED
