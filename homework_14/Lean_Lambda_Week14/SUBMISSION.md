@@ -5,7 +5,7 @@
 - **執行方式**　解壓縮後，在含有 `lakefile.toml` 的資料夾執行 `lake build`。
 - **驗證紀錄**　[verification.txt](verification.txt)
 
-## 可貼到作業平台的介紹
+## 作業平台的介紹
 
 本次作業延續第 6 週的 Python Lambda Calculus 專案，將其中的 β 化簡、變數捕獲、同名變數遮蔽、Church 布林與 Church 數字範例改寫成 Lean 函數。我用 `#reduce` 觀察化簡結果，再用 `calc` 和 `rfl` 讓 Lean 檢查每一步化簡是否成立。
 
